@@ -14,9 +14,9 @@ REPO CANVAS — УСТАНОВКА В СУЩЕСТВУЮЩИЙ ПРОЕКТ
 
 3. Используй поставленный архив этой версии. Если его ещё нет, в checkout Repo Canvas выполни `npm ci`, `npm run build` и `npm pack`; затем передай полученный архив в целевой проект. Номер версии сам по себе не означает, что тег уже опубликован на GitHub.
 
-   Если получен архив `repo-canvas-0.14.0.tgz`, установи глобальный CLI вне репозитория:
+   Если получен архив `repo-canvas-0.14.1.tgz`, установи глобальный CLI вне репозитория:
 
-   npm install --global --ignore-scripts /path/to/repo-canvas-0.14.0.tgz
+   npm install --global --ignore-scripts /path/to/repo-canvas-0.14.1.tgz
    repo-canvas init
    repo-canvas skeleton
 

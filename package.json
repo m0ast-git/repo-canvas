@@ -1,6 +1,6 @@
 {
   "name": "repo-canvas",
-  "version": "0.14.0",
+  "version": "0.14.1",
   "description": "A local semantic repository map with live Codex, Claude Code and Kimi Code work",
   "type": "module",
   "license": "MIT",
@@ -53,8 +53,8 @@
   "dependencies": {
     "@vscode/tree-sitter-wasm": "0.3.1",
     "ajv": "8.20.0",
-    "@modelcontextprotocol/sdk": "1.30.1",
-    "zod": "4.6.5"
+    "@modelcontextprotocol/sdk": "1.32.0",
+    "zod": "4.6.6"
   },
   "devDependencies": {
     "@vitejs/plugin-react": "^6.0.5",

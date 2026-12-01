@@ -60,7 +60,7 @@ npm pack
 In another repository, install the delivered archive outside the project:
 
 ```sh
-npm install --global --ignore-scripts /path/to/repo-canvas-0.14.0.tgz
+npm install --global --ignore-scripts /path/to/repo-canvas-0.14.1.tgz
 cd /path/to/project
 repo-canvas init
 repo-canvas skeleton

@@ -27,11 +27,11 @@ Node server → events.jsonl → reducer/cache/history → publicSnapshot/SSE �
 - Браузер:4сценария/36переходов, light/dark/390×844,12px при55%, reduced motion, источник проблемы, настройки, две вкладки/SSE, rename/drag/undo, arrange249pinned+1automatic/undo, exact saved SVG, comparison/Live, since-visit/dismiss. 20s без state/revision polling, offline241ms.
 - 250/600/depth4/6работ: обзор383ms, модуль6линий45ms, область24линии373ms, pan/zoom routingRun3→3. Core Ultra7 255HX/31.4GiB/Windows/Chromium151. Это не слабое устройство и не полный одновременный расчёт600линий.
 - CIEDE2000 min20.79light/20.30dark, проверенные тексты≥5.35:1/7.82:1. Числа и PNG сохранены.
-- NTFS:394snapshots, логически243779235bytes, на диске135066401bytes, экономия108712834bytes. SHA всех исходных снимков/геометрии до/после совпали. Последний SHA events.jsonl:6327769e54435a275c57c7e966d045113bdc210bf402defa3cdc5ddc13591fc5 — исходный не изменился.
+- NTFS:394snapshots, логически243779235bytes, на диске135066401bytes, экономия108712834bytes. SHA всех исходных снимков/геометрии до/после совпали. Контрольная сумма журнала осталась прежней.
 
 ## Живые ресурсы
 
-- Один сервер: http://127.0.0.1:4173, PID36196, exec session88461, root C:/Projects/visuals. Перед любым завершением перепроверять PID/command line. 4174 не слушается.
+- Один сервер: http://127.0.0.1:4173, PID36196, exec session88461, рабочая копия Repo Canvas. Перед любым завершением перепроверять PID/command line. 4174 не слушается.
 - REPO_CANVAS_OBSERVE=0 и AUTO_OPEN=0 на этом запуске. Конфигурация владельца enabled=true сохранена. Health объясняет временную паузу, Settings даёт явную кнопку возобновления. Не заявлять, что фоновые модели сейчас работают.
 - QA Chromium/context закрыты. Все model-build процессы завершены; чужие node/MCP/Chrome процессы не трогались.
 - CUA инициализирован, браузер Chrome ID2, профиль владельца. Новая вкладка407053637 получила ERR_BLOCKED_BY_CLIENT, обычный Reload не помог; она закрыта. Существующая пользовательская вкладка407053189 не управлялась из-за timeout Emulation.setFocusEmulationEnabled и не закрывалась. Карту в пользовательском Chrome показать не удалось.

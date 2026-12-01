@@ -1,11 +1,14 @@
+import {readFileSync} from "node:fs";
 import {Server} from "@modelcontextprotocol/sdk/server/index.js";
 import {StdioServerTransport} from "@modelcontextprotocol/sdk/server/stdio.js";
 import {CallToolRequestSchema,ListToolsRequestSchema} from "@modelcontextprotocol/sdk/types.js";
 import {agentTools,callAgentTool} from "./agent-context.mjs";
 import {validateStructuredValue} from "./structured-schema.mjs";
 
+const {name,version}=JSON.parse(readFileSync(new URL("../../package.json",import.meta.url),"utf8"));
+
 export async function startContextServer(transport=new StdioServerTransport()) {
-  const server=new Server({name:"repo-canvas",version:"0.14.0"},{capabilities:{tools:{}}});
+  const server=new Server({name,version},{capabilities:{tools:{}}});
   server.setRequestHandler(ListToolsRequestSchema,async()=>({tools:agentTools}));
   server.setRequestHandler(CallToolRequestSchema,async request=>{
     try {
