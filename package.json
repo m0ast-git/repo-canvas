@@ -58,7 +58,7 @@
   },
   "devDependencies": {
     "@vitejs/plugin-react": "^6.0.5",
-    "vite": "^8.2.1",
+    "vite": "~8.2.6",
     "@mr_mint/elkjs-libavoid": "0.5.0",
     "@openai/codex": "0.153.4",
     "@phosphor-icons/react": "2.1.10",
